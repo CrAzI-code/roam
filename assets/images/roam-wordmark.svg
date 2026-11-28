@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" role="img" aria-labelledby="title">
+  <title id="title">Roam wordmark</title>
+  <text
+    x="160"
+    y="73"
+    fill="#0B0B1A"
+    text-anchor="middle"
+    font-family="Outfit_700Bold, Outfit, Arial, sans-serif"
+    font-size="72"
+    font-weight="700"
+    letter-spacing="-2.5"
+  >roam</text>
+</svg>

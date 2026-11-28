@@ -1,0 +1,1003 @@
+{
+  "seedVersion": 1,
+  "projectId": "5vy2pq46",
+  "dataset": "production",
+  "hosts": [
+    {
+      "seedKey": "roam-demo-host-maya-chen",
+      "displayName": "Maya Chen",
+      "slug": "maya-chen",
+      "isDemo": true,
+      "shortBio": "Maya is a longtime mountain-home host who shares thoughtful local tips for trail days and slow evenings.",
+      "responseTimeHours": 1,
+      "languages": ["English"],
+      "contactMethod": "inAppMessage"
+    },
+    {
+      "seedKey": "roam-demo-host-theo-bennett",
+      "displayName": "Theo Bennett",
+      "slug": "theo-bennett",
+      "isDemo": true,
+      "shortBio": "Theo looks after a small collection of design-minded homes and is happy to help guests plan an easy arrival.",
+      "responseTimeHours": 2,
+      "languages": ["English"],
+      "contactMethod": "inAppMessage"
+    },
+    {
+      "seedKey": "roam-demo-host-elena-ruiz",
+      "displayName": "Elena Ruiz",
+      "slug": "elena-ruiz",
+      "isDemo": true,
+      "shortBio": "Elena hosts relaxed coastal and desert stays with practical recommendations for exploring nearby.",
+      "responseTimeHours": 1,
+      "languages": ["English", "Spanish"],
+      "contactMethod": "inAppMessage"
+    },
+    {
+      "seedKey": "roam-demo-host-jordan-brooks",
+      "displayName": "Jordan Brooks",
+      "slug": "jordan-brooks",
+      "isDemo": true,
+      "shortBio": "Jordan is a city-and-coast host who helps guests find neighborhood coffee, transit, and favorite walks.",
+      "responseTimeHours": 3,
+      "languages": ["English"],
+      "contactMethod": "inAppMessage"
+    },
+    {
+      "seedKey": "roam-demo-host-priya-shah",
+      "displayName": "Priya Shah",
+      "slug": "priya-shah",
+      "isDemo": true,
+      "shortBio": "Priya enjoys welcoming travelers to comfortable homes with easy access to local food and culture.",
+      "responseTimeHours": 2,
+      "languages": ["English", "Hindi"],
+      "contactMethod": "inAppMessage"
+    },
+    {
+      "seedKey": "roam-demo-host-sam-rivera",
+      "displayName": "Sam Rivera",
+      "slug": "sam-rivera",
+      "isDemo": true,
+      "shortBio": "Sam shares small-town and woodland stays, with clear arrival notes and favorite nearby outdoor spots.",
+      "responseTimeHours": 2,
+      "languages": ["English"],
+      "contactMethod": "inAppMessage"
+    }
+  ],
+  "policies": [
+    {
+      "seedKey": "roam-demo-policy-house-rules",
+      "title": "Shared house rules",
+      "slug": "shared-house-rules",
+      "isDemo": true,
+      "kind": "houseRules",
+      "body": "Please keep noise low between 10:00 PM and 8:00 AM, and do not host parties or events. Smoking is not permitted indoors. Leave the home reasonably tidy and follow the checkout instructions provided by your host."
+    },
+    {
+      "seedKey": "roam-demo-policy-pet-rules",
+      "title": "Pet-friendly stay rules",
+      "slug": "pet-friendly-stay-rules",
+      "isDemo": true,
+      "kind": "petRules",
+      "body": "Pets are welcome only at stays marked pet-friendly. Keep pets supervised, clean up after them indoors and outdoors, and keep them off beds and upholstered furniture unless the host has explicitly allowed it. Please share any pet-related questions with your host before arrival."
+    },
+    {
+      "seedKey": "roam-demo-policy-no-pets",
+      "title": "No-pets stay rules",
+      "slug": "no-pets-stay-rules",
+      "isDemo": true,
+      "kind": "petRules",
+      "body": "Pets are not permitted at this stay. If you need an accessibility accommodation, contact Roam support before booking so the request can be reviewed with the host."
+    },
+    {
+      "seedKey": "roam-demo-policy-arrival",
+      "title": "Standard arrival and departure",
+      "slug": "standard-arrival-and-departure",
+      "isDemo": true,
+      "kind": "arrival",
+      "body": "Check-in begins at 4:00 PM and checkout is by 11:00 AM local time. Your host will share the demo arrival instructions before the stay. Please message your host if your estimated arrival time changes."
+    }
+  ],
+  "stays": [
+    {
+      "seedKey": "roam-demo-stay-lake-arrowhead-cabin",
+      "name": "Modern Cabin with Hot Tub",
+      "slug": "modern-cabin-with-hot-tub-lake-arrowhead",
+      "propertyType": "cabin",
+      "nightlyRate": 289,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 3,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.97,
+      "reviewCount": 184,
+      "hostKey": "roam-demo-host-maya-chen",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Lake Arrowhead",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Arrowhead Woods",
+        "coordinates": {"lat": 34.2483, "lng": -117.1892},
+        "nearbyPlaces": [
+          {"name": "Lake Arrowhead Village", "placeType": "foodAndDrink", "distanceMiles": 2.4},
+          {"name": "Heaps Peak Arboretum", "placeType": "outdoors", "distanceMiles": 4.1}
+        ]
+      },
+      "amenities": ["hotTub", "firePit", "forestView", "wifi", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A quiet cedar hideaway tucked among the pines, with a private hot tub and outdoor fire pit."
+    },
+    {
+      "seedKey": "roam-demo-stay-bend-pine-cabin",
+      "name": "Pine Ridge A-Frame",
+      "slug": "pine-ridge-a-frame-bend",
+      "propertyType": "cabin",
+      "nightlyRate": 245,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1.5,
+      "petFriendly": true,
+      "rating": 4.96,
+      "reviewCount": 126,
+      "hostKey": "roam-demo-host-theo-bennett",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Bend",
+        "region": "OR",
+        "country": "United States",
+        "neighborhood": "Westside",
+        "coordinates": {"lat": 44.0582, "lng": -121.3153},
+        "nearbyPlaces": [
+          {"name": "Deschutes River Trail", "placeType": "outdoors", "distanceMiles": 1.8},
+          {"name": "Downtown Bend", "placeType": "foodAndDrink", "distanceMiles": 2.6}
+        ]
+      },
+      "amenities": ["fireplace", "hotTub", "forestView", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A bright A-frame with a private hot tub, wood-burning fireplace, and trailheads just beyond the backyard."
+    },
+    {
+      "seedKey": "roam-demo-stay-malibu-coast-villa",
+      "name": "Ocean View Beach Villa",
+      "slug": "ocean-view-beach-villa-malibu",
+      "propertyType": "beach",
+      "nightlyRate": 425,
+      "maxGuests": 8,
+      "bedrooms": 4,
+      "beds": 5,
+      "bathrooms": 3,
+      "petFriendly": false,
+      "rating": 4.97,
+      "reviewCount": 212,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Malibu",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Central Malibu",
+        "coordinates": {"lat": 34.0259, "lng": -118.7798},
+        "nearbyPlaces": [
+          {"name": "Malibu Pier", "placeType": "attraction", "distanceMiles": 3.2},
+          {"name": "Zuma Beach", "placeType": "beach", "distanceMiles": 4.8}
+        ]
+      },
+      "amenities": ["beachAccess", "oceanView", "outdoorShower", "outdoorDining"],
+      "imageUrl": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A breezy coastal home above the sand with wide Pacific views and an easy beach walk."
+    },
+    {
+      "seedKey": "roam-demo-stay-palm-springs-pool-villa",
+      "name": "Palm Grove Pool House",
+      "slug": "palm-grove-pool-house-palm-springs",
+      "propertyType": "villa",
+      "nightlyRate": 319,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 3,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.93,
+      "reviewCount": 98,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Palm Springs",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Twin Palms",
+        "coordinates": {"lat": 33.8303, "lng": -116.5453},
+        "nearbyPlaces": [
+          {"name": "Palm Springs Art Museum", "placeType": "attraction", "distanceMiles": 2.1},
+          {"name": "Indian Canyons", "placeType": "outdoors", "distanceMiles": 3.7}
+        ]
+      },
+      "amenities": ["pool", "hotTub", "mountainView", "outdoorDining"],
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A mid-century desert retreat with a private pool, hot tub, and mountain-view patio."
+    },
+    {
+      "seedKey": "roam-demo-stay-portland-eastside-loft",
+      "name": "Eastside City Loft",
+      "slug": "eastside-city-loft-portland",
+      "propertyType": "city",
+      "nightlyRate": 189,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "petFriendly": false,
+      "rating": 4.88,
+      "reviewCount": 143,
+      "hostKey": "roam-demo-host-theo-bennett",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Portland",
+        "region": "OR",
+        "country": "United States",
+        "neighborhood": "Buckman",
+        "coordinates": {"lat": 45.5152, "lng": -122.6501},
+        "nearbyPlaces": [
+          {"name": "Eastbank Esplanade", "placeType": "outdoors", "distanceMiles": 0.8},
+          {"name": "Hawthorne cafes", "placeType": "foodAndDrink", "distanceMiles": 0.4}
+        ]
+      },
+      "amenities": ["walkableArea", "workspace", "wifi", "kitchen"],
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A calm, light-filled loft a short walk from local coffee shops, restaurants, and parks."
+    },
+    {
+      "seedKey": "roam-demo-stay-big-bear-lake-cabin",
+      "name": "Cedar Moon Cabin",
+      "slug": "cedar-moon-cabin-big-bear-lake",
+      "propertyType": "cabin",
+      "nightlyRate": 198,
+      "maxGuests": 5,
+      "bedrooms": 2,
+      "beds": 3,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.94,
+      "reviewCount": 167,
+      "hostKey": "roam-demo-host-maya-chen",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Big Bear Lake",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Fox Farm",
+        "coordinates": {"lat": 34.2439, "lng": -116.9114},
+        "nearbyPlaces": [
+          {"name": "Big Bear Lake", "placeType": "outdoors", "distanceMiles": 1.7},
+          {"name": "Snow Summit", "placeType": "attraction", "distanceMiles": 2.2}
+        ]
+      },
+      "amenities": ["hotTub", "firePit", "forestView", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A quiet mountain cabin with a private hot tub, a sunny deck, and easy access to Big Bear Lake."
+    },
+    {
+      "seedKey": "roam-demo-stay-tahoe-ridge-aframe",
+      "name": "Tahoe Ridge A-Frame",
+      "slug": "tahoe-ridge-a-frame-south-lake-tahoe",
+      "propertyType": "cabin",
+      "nightlyRate": 365,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.91,
+      "reviewCount": 88,
+      "hostKey": "roam-demo-host-maya-chen",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "South Lake Tahoe",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Tahoe Sierra",
+        "coordinates": {"lat": 38.9399, "lng": -119.9772},
+        "nearbyPlaces": [
+          {"name": "Lake Tahoe beaches", "placeType": "beach", "distanceMiles": 2.8},
+          {"name": "Heavenly Mountain Resort", "placeType": "attraction", "distanceMiles": 4.5}
+        ]
+      },
+      "amenities": ["hotTub", "fireplace", "mountainView", "freeParking", "skiAccess"],
+      "imageUrl": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A quiet alpine A-frame with a private hot tub close to the lake, ski lifts, and mountain trails."
+    },
+    {
+      "seedKey": "roam-demo-stay-sonoma-vineyard-cottage",
+      "name": "Vineyard Cottage",
+      "slug": "vineyard-cottage-sonoma",
+      "propertyType": "cabin",
+      "nightlyRate": 298,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 2,
+      "petFriendly": false,
+      "rating": 4.89,
+      "reviewCount": 74,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Sonoma",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Sonoma Valley",
+        "coordinates": {"lat": 38.2919, "lng": -122.458},
+        "nearbyPlaces": [
+          {"name": "Sonoma Plaza", "placeType": "attraction", "distanceMiles": 3.4},
+          {"name": "Local tasting rooms", "placeType": "foodAndDrink", "distanceMiles": 1.2}
+        ]
+      },
+      "amenities": ["hotTub", "garden", "outdoorDining", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A private cottage among old vines, with a garden patio, hot tub, and tasting rooms nearby."
+    },
+    {
+      "seedKey": "roam-demo-stay-asheville-woodland-cabin",
+      "name": "Blue Ridge Hideaway",
+      "slug": "blue-ridge-hideaway-asheville",
+      "propertyType": "cabin",
+      "nightlyRate": 232,
+      "maxGuests": 5,
+      "bedrooms": 2,
+      "beds": 3,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.95,
+      "reviewCount": 119,
+      "hostKey": "roam-demo-host-sam-rivera",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Asheville",
+        "region": "NC",
+        "country": "United States",
+        "neighborhood": "Blue Ridge foothills",
+        "coordinates": {"lat": 35.5951, "lng": -82.5515},
+        "nearbyPlaces": [
+          {"name": "Blue Ridge Parkway", "placeType": "outdoors", "distanceMiles": 5.2},
+          {"name": "Downtown Asheville", "placeType": "foodAndDrink", "distanceMiles": 6.1}
+        ]
+      },
+      "amenities": ["firePit", "mountainView", "hikingTrails", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A light-filled cabin in the Blue Ridge foothills, a short drive from Asheville's food scene."
+    },
+    {
+      "seedKey": "roam-demo-stay-san-diego-coastal-bungalow",
+      "name": "Ocean Park Bungalow",
+      "slug": "ocean-park-bungalow-san-diego",
+      "propertyType": "beach",
+      "nightlyRate": 264,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1,
+      "petFriendly": true,
+      "rating": 4.92,
+      "reviewCount": 156,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Pacific Beach",
+        "coordinates": {"lat": 32.7936, "lng": -117.255},
+        "nearbyPlaces": [
+          {"name": "Pacific Beach boardwalk", "placeType": "beach", "distanceMiles": 0.4},
+          {"name": "Neighborhood cafes", "placeType": "foodAndDrink", "distanceMiles": 0.3}
+        ]
+      },
+      "amenities": ["beachAccess", "outdoorShower", "wifi", "walkableArea"],
+      "imageUrl": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A relaxed bungalow near the sand, neighborhood cafes, and the Pacific Beach boardwalk."
+    },
+    {
+      "seedKey": "roam-demo-stay-newport-beach-cottage",
+      "name": "Harbor Walk Cottage",
+      "slug": "harbor-walk-cottage-newport-beach",
+      "propertyType": "beach",
+      "nightlyRate": 348,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1.5,
+      "petFriendly": false,
+      "rating": 4.9,
+      "reviewCount": 91,
+      "hostKey": "roam-demo-host-jordan-brooks",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Newport Beach",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Balboa Peninsula",
+        "coordinates": {"lat": 33.6189, "lng": -117.9298},
+        "nearbyPlaces": [
+          {"name": "Newport Harbor", "placeType": "beach", "distanceMiles": 0.5},
+          {"name": "Balboa Island ferry", "placeType": "attraction", "distanceMiles": 1.3}
+        ]
+      },
+      "amenities": ["beachAccess", "bikes", "outdoorDining", "walkableArea"],
+      "imageUrl": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A breezy coastal cottage a few blocks from the harbor, local shops, and sandy beaches."
+    },
+    {
+      "seedKey": "roam-demo-stay-cannon-beach-retreat",
+      "name": "Haystack Rock Retreat",
+      "slug": "haystack-rock-retreat-cannon-beach",
+      "propertyType": "beach",
+      "nightlyRate": 312,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.96,
+      "reviewCount": 203,
+      "hostKey": "roam-demo-host-theo-bennett",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Cannon Beach",
+        "region": "OR",
+        "country": "United States",
+        "neighborhood": "Tolovana Park",
+        "coordinates": {"lat": 45.8918, "lng": -123.9615},
+        "nearbyPlaces": [
+          {"name": "Haystack Rock", "placeType": "beach", "distanceMiles": 1.2},
+          {"name": "Cannon Beach shops", "placeType": "foodAndDrink", "distanceMiles": 1.6}
+        ]
+      },
+      "amenities": ["beachAccess", "oceanView", "fireplace", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A warm coastal retreat with a fireplace and a short path to the famous shoreline."
+    },
+    {
+      "seedKey": "roam-demo-stay-seattle-capitol-hill-apartment",
+      "name": "Capitol Hill Corner Flat",
+      "slug": "capitol-hill-corner-flat-seattle",
+      "propertyType": "city",
+      "nightlyRate": 176,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "petFriendly": false,
+      "rating": 4.87,
+      "reviewCount": 132,
+      "hostKey": "roam-demo-host-priya-shah",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Seattle",
+        "region": "WA",
+        "country": "United States",
+        "neighborhood": "Capitol Hill",
+        "coordinates": {"lat": 47.6231, "lng": -122.3165},
+        "nearbyPlaces": [
+          {"name": "Capitol Hill light rail", "placeType": "transit", "distanceMiles": 0.5},
+          {"name": "Volunteer Park", "placeType": "outdoors", "distanceMiles": 0.8}
+        ]
+      },
+      "amenities": ["workspace", "wifi", "walkableArea", "kitchen"],
+      "imageUrl": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A comfortable city base close to Capitol Hill cafes, light rail, and neighborhood parks."
+    },
+    {
+      "seedKey": "roam-demo-stay-san-francisco-pacific-heights-flat",
+      "name": "Pacific Heights Flat",
+      "slug": "pacific-heights-flat-san-francisco",
+      "propertyType": "city",
+      "nightlyRate": 238,
+      "maxGuests": 3,
+      "bedrooms": 1,
+      "beds": 2,
+      "bathrooms": 1,
+      "petFriendly": true,
+      "rating": 4.93,
+      "reviewCount": 87,
+      "hostKey": "roam-demo-host-priya-shah",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "San Francisco",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Pacific Heights",
+        "coordinates": {"lat": 37.7925, "lng": -122.4382},
+        "nearbyPlaces": [
+          {"name": "Lafayette Park", "placeType": "outdoors", "distanceMiles": 0.4},
+          {"name": "Fillmore Street bakeries", "placeType": "foodAndDrink", "distanceMiles": 0.3}
+        ]
+      },
+      "amenities": ["workspace", "wifi", "bayView", "walkableArea"],
+      "imageUrl": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A bright apartment with bay glimpses and easy walks to local bakeries and transit."
+    },
+    {
+      "seedKey": "roam-demo-stay-brooklyn-brownstone-loft",
+      "name": "Brooklyn Brownstone Loft",
+      "slug": "brooklyn-brownstone-loft",
+      "propertyType": "city",
+      "nightlyRate": 219,
+      "maxGuests": 3,
+      "bedrooms": 1,
+      "beds": 2,
+      "bathrooms": 1,
+      "petFriendly": false,
+      "rating": 4.9,
+      "reviewCount": 111,
+      "hostKey": "roam-demo-host-jordan-brooks",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Brooklyn",
+        "region": "NY",
+        "country": "United States",
+        "neighborhood": "Bedford-Stuyvesant",
+        "coordinates": {"lat": 40.6892, "lng": -73.9418},
+        "nearbyPlaces": [
+          {"name": "Bedford-Nostrand subway", "placeType": "transit", "distanceMiles": 0.4},
+          {"name": "Neighborhood restaurants", "placeType": "foodAndDrink", "distanceMiles": 0.3}
+        ]
+      },
+      "amenities": ["workspace", "kitchen", "subwayAccess", "walkableArea"],
+      "imageUrl": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A quiet brownstone apartment near neighborhood restaurants and a quick subway ride to Manhattan."
+    },
+    {
+      "seedKey": "roam-demo-stay-joshua-tree-desert-casita",
+      "name": "Desert Bloom Casita",
+      "slug": "desert-bloom-casita-joshua-tree",
+      "propertyType": "villa",
+      "nightlyRate": 289,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.98,
+      "reviewCount": 176,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Joshua Tree",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Joshua Tree Village",
+        "coordinates": {"lat": 34.1347, "lng": -116.3131},
+        "nearbyPlaces": [
+          {"name": "Joshua Tree National Park west entrance", "placeType": "outdoors", "distanceMiles": 7.5},
+          {"name": "Joshua Tree Village cafes", "placeType": "foodAndDrink", "distanceMiles": 1.1}
+        ]
+      },
+      "amenities": ["pool", "outdoorDining", "desertView", "privatePatio"],
+      "imageUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A design-forward casita with a plunge pool, wide desert views, and dark skies at night."
+    },
+    {
+      "seedKey": "roam-demo-stay-scottsdale-courtyard-villa",
+      "name": "Scottsdale Courtyard Villa",
+      "slug": "scottsdale-courtyard-villa",
+      "propertyType": "villa",
+      "nightlyRate": 387,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2.5,
+      "petFriendly": false,
+      "rating": 4.94,
+      "reviewCount": 105,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Scottsdale",
+        "region": "AZ",
+        "country": "United States",
+        "neighborhood": "South Scottsdale",
+        "coordinates": {"lat": 33.4942, "lng": -111.9261},
+        "nearbyPlaces": [
+          {"name": "Old Town Scottsdale", "placeType": "foodAndDrink", "distanceMiles": 2.8},
+          {"name": "Papago Park", "placeType": "outdoors", "distanceMiles": 4.2}
+        ]
+      },
+      "amenities": ["pool", "hotTub", "mountainView", "outdoorDining"],
+      "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A private courtyard villa with a pool, spa, and easy access to desert trails and golf."
+    },
+    {
+      "seedKey": "roam-demo-stay-santa-fe-adobe-house",
+      "name": "Sagebrush Adobe House",
+      "slug": "sagebrush-adobe-house-santa-fe",
+      "propertyType": "villa",
+      "nightlyRate": 254,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.91,
+      "reviewCount": 83,
+      "hostKey": "roam-demo-host-sam-rivera",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Santa Fe",
+        "region": "NM",
+        "country": "United States",
+        "neighborhood": "Historic Eastside",
+        "coordinates": {"lat": 35.687, "lng": -105.9378},
+        "nearbyPlaces": [
+          {"name": "Santa Fe Plaza", "placeType": "attraction", "distanceMiles": 1.2},
+          {"name": "Canyon Road galleries", "placeType": "attraction", "distanceMiles": 0.6}
+        ]
+      },
+      "amenities": ["hotTub", "privatePatio", "fireplace", "mountainView"],
+      "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A restored adobe home with a private patio, hot tub, and kiva fireplace."
+    },
+    {
+      "seedKey": "roam-demo-stay-priest-lake-aframe",
+      "name": "Juniper Lake A-Frame",
+      "slug": "juniper-lake-a-frame-priest-lake",
+      "propertyType": "cabin",
+      "nightlyRate": 268,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1.5,
+      "petFriendly": true,
+      "rating": 4.93,
+      "reviewCount": 61,
+      "hostKey": "roam-demo-host-maya-chen",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Priest Lake",
+        "region": "ID",
+        "country": "United States",
+        "neighborhood": "East Shore",
+        "coordinates": {"lat": 48.5361, "lng": -116.8857},
+        "nearbyPlaces": [
+          {"name": "Priest Lake shoreline", "placeType": "beach", "distanceMiles": 0.7},
+          {"name": "Hanna Flats trailhead", "placeType": "outdoors", "distanceMiles": 2.6}
+        ]
+      },
+      "amenities": ["lakeAccess", "firePit", "wifi", "forestView"],
+      "imageUrl": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A cedar A-frame tucked in evergreens, with a short walk to the lake and quiet evenings on the deck."
+    },
+    {
+      "seedKey": "roam-demo-stay-mendocino-bluff-cottage",
+      "name": "Mendocino Bluff Cottage",
+      "slug": "mendocino-bluff-cottage",
+      "propertyType": "beach",
+      "nightlyRate": 342,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1.5,
+      "petFriendly": false,
+      "rating": 4.95,
+      "reviewCount": 79,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Mendocino",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Little River",
+        "coordinates": {"lat": 39.3077, "lng": -123.7995},
+        "nearbyPlaces": [
+          {"name": "Van Damme State Park", "placeType": "outdoors", "distanceMiles": 1.1},
+          {"name": "Mendocino village shops", "placeType": "foodAndDrink", "distanceMiles": 3.2}
+        ]
+      },
+      "amenities": ["oceanView", "beachAccess", "fireplace", "garden"],
+      "imageUrl": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A small coastal cottage above a rugged stretch of shoreline, with foggy mornings and village galleries nearby."
+    },
+    {
+      "seedKey": "roam-demo-stay-austin-garden-bungalow",
+      "name": "East Austin Garden Bungalow",
+      "slug": "east-austin-garden-bungalow",
+      "propertyType": "city",
+      "nightlyRate": 214,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 1,
+      "petFriendly": true,
+      "rating": 4.89,
+      "reviewCount": 54,
+      "hostKey": "roam-demo-host-priya-shah",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Austin",
+        "region": "TX",
+        "country": "United States",
+        "neighborhood": "East Cesar Chavez",
+        "coordinates": {"lat": 30.253, "lng": -97.7284},
+        "nearbyPlaces": [
+          {"name": "Lady Bird Lake trail", "placeType": "outdoors", "distanceMiles": 0.9},
+          {"name": "East Sixth Street cafes", "placeType": "foodAndDrink", "distanceMiles": 0.6}
+        ]
+      },
+      "amenities": ["kitchen", "garden", "wifi", "workspace"],
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A relaxed bungalow with a leafy private garden, close to East Austin restaurants and riverside paths."
+    },
+    {
+      "seedKey": "roam-demo-stay-kiawah-marshview-house",
+      "name": "Marshview Beach House",
+      "slug": "marshview-beach-house-kiawah-island",
+      "propertyType": "beach",
+      "nightlyRate": 388,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2,
+      "petFriendly": false,
+      "rating": 4.96,
+      "reviewCount": 102,
+      "hostKey": "roam-demo-host-jordan-brooks",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Kiawah Island",
+        "region": "SC",
+        "country": "United States",
+        "neighborhood": "East Beach",
+        "coordinates": {"lat": 32.6082, "lng": -80.0848},
+        "nearbyPlaces": [
+          {"name": "Kiawah Island beach", "placeType": "beach", "distanceMiles": 0.5},
+          {"name": "Marsh Island Park", "placeType": "outdoors", "distanceMiles": 1.4}
+        ]
+      },
+      "amenities": ["beachAccess", "outdoorShower", "outdoorDining", "wifi"],
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A low-country home with a screened porch, sea breezes, and an easy path toward the island beach."
+    },
+    {
+      "seedKey": "roam-demo-stay-park-city-chalet",
+      "name": "Aspen Creek Chalet",
+      "slug": "aspen-creek-chalet-park-city",
+      "propertyType": "cabin",
+      "nightlyRate": 419,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.97,
+      "reviewCount": 90,
+      "hostKey": "roam-demo-host-maya-chen",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Park City",
+        "region": "UT",
+        "country": "United States",
+        "neighborhood": "Prospector",
+        "coordinates": {"lat": 40.6461, "lng": -111.4979},
+        "nearbyPlaces": [
+          {"name": "Historic Main Street", "placeType": "foodAndDrink", "distanceMiles": 1.4},
+          {"name": "Rail Trail access", "placeType": "outdoors", "distanceMiles": 0.5}
+        ]
+      },
+      "amenities": ["fireplace", "mountainView", "freeParking", "hotTub", "skiAccess"],
+      "imageUrl": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A mountain chalet with a fireplace and a private hot tub, set near the town trail and ski shuttles."
+    },
+    {
+      "seedKey": "roam-demo-stay-hood-river-loft",
+      "name": "Hood River Riverbend Loft",
+      "slug": "hood-river-riverbend-loft",
+      "propertyType": "city",
+      "nightlyRate": 246,
+      "maxGuests": 3,
+      "bedrooms": 1,
+      "beds": 2,
+      "bathrooms": 1,
+      "petFriendly": false,
+      "rating": 4.9,
+      "reviewCount": 44,
+      "hostKey": "roam-demo-host-theo-bennett",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Hood River",
+        "region": "OR",
+        "country": "United States",
+        "neighborhood": "Downtown",
+        "coordinates": {"lat": 45.7054, "lng": -121.5215},
+        "nearbyPlaces": [
+          {"name": "Hood River waterfront", "placeType": "outdoors", "distanceMiles": 0.3},
+          {"name": "Downtown tasting rooms", "placeType": "foodAndDrink", "distanceMiles": 0.2}
+        ]
+      },
+      "amenities": ["riverView", "workspace", "wifi", "walkableArea"],
+      "imageUrl": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A compact loft near the Columbia River waterfront, with independent cafes and shops close by."
+    },
+    {
+      "seedKey": "roam-demo-stay-woodstock-fern-cabin",
+      "name": "Woodstock Fern Cabin",
+      "slug": "woodstock-fern-cabin",
+      "propertyType": "cabin",
+      "nightlyRate": 278,
+      "maxGuests": 5,
+      "bedrooms": 2,
+      "beds": 3,
+      "bathrooms": 1.5,
+      "petFriendly": true,
+      "rating": 4.92,
+      "reviewCount": 67,
+      "hostKey": "roam-demo-host-sam-rivera",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Woodstock",
+        "region": "NY",
+        "country": "United States",
+        "neighborhood": "Tinker Street",
+        "coordinates": {"lat": 42.0409, "lng": -74.1182},
+        "nearbyPlaces": [
+          {"name": "Overlook Mountain trailhead", "placeType": "outdoors", "distanceMiles": 3.4},
+          {"name": "Woodstock village", "placeType": "foodAndDrink", "distanceMiles": 1.1}
+        ]
+      },
+      "amenities": ["fireplace", "forestView", "firePit", "hotTub"],
+      "imageUrl": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A tucked-away Catskills cabin with a wood stove, a small soaking tub, and leafy trails nearby."
+    },
+    {
+      "seedKey": "roam-demo-stay-ojai-citrus-casita",
+      "name": "Ojai Citrus Casita",
+      "slug": "ojai-citrus-casita",
+      "propertyType": "villa",
+      "nightlyRate": 326,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 2,
+      "petFriendly": false,
+      "rating": 4.94,
+      "reviewCount": 58,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Ojai",
+        "region": "CA",
+        "country": "United States",
+        "neighborhood": "Meiners Oaks",
+        "coordinates": {"lat": 34.448, "lng": -119.2851},
+        "nearbyPlaces": [
+          {"name": "Ojai Valley Trail", "placeType": "outdoors", "distanceMiles": 0.8},
+          {"name": "Ojai village galleries", "placeType": "attraction", "distanceMiles": 2.2}
+        ]
+      },
+      "amenities": ["garden", "privatePatio", "pool", "mountainView"],
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A sunlit casita beside citrus trees, with a private patio and views toward the Topatopa Mountains."
+    },
+    {
+      "seedKey": "roam-demo-stay-charleston-courtyard-flat",
+      "name": "Charleston Courtyard Flat",
+      "slug": "charleston-courtyard-flat",
+      "propertyType": "city",
+      "nightlyRate": 205,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "petFriendly": false,
+      "rating": 4.88,
+      "reviewCount": 72,
+      "hostKey": "roam-demo-host-jordan-brooks",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Charleston",
+        "region": "SC",
+        "country": "United States",
+        "neighborhood": "Cannonborough-Elliotborough",
+        "coordinates": {"lat": 32.7858, "lng": -79.9432},
+        "nearbyPlaces": [
+          {"name": "King Street restaurants", "placeType": "foodAndDrink", "distanceMiles": 0.4},
+          {"name": "Marion Square", "placeType": "outdoors", "distanceMiles": 0.8}
+        ]
+      },
+      "amenities": ["garden", "walkableArea", "kitchen", "wifi"],
+      "imageUrl": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A quiet historic district flat with a small courtyard, walkable dining, and a simple city layout."
+    },
+    {
+      "seedKey": "roam-demo-stay-olympic-rainforest-lodge",
+      "name": "Olympic Rainforest Lodge",
+      "slug": "olympic-rainforest-lodge-port-angeles",
+      "propertyType": "cabin",
+      "nightlyRate": 294,
+      "maxGuests": 6,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": 2,
+      "petFriendly": true,
+      "rating": 4.96,
+      "reviewCount": 81,
+      "hostKey": "roam-demo-host-theo-bennett",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Port Angeles",
+        "region": "WA",
+        "country": "United States",
+        "neighborhood": "Glen Cove",
+        "coordinates": {"lat": 48.1181, "lng": -123.4307},
+        "nearbyPlaces": [
+          {"name": "Olympic National Park visitor center", "placeType": "outdoors", "distanceMiles": 4.5},
+          {"name": "Port Angeles waterfront", "placeType": "attraction", "distanceMiles": 5.8}
+        ]
+      },
+      "amenities": ["forestView", "firePit", "hikingTrails", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A timber lodge surrounded by evergreens, with a covered porch and trail access a short drive away."
+    },
+    {
+      "seedKey": "roam-demo-stay-key-west-harbor-hideaway",
+      "name": "Key West Harbor Hideaway",
+      "slug": "key-west-harbor-hideaway",
+      "propertyType": "beach",
+      "nightlyRate": 372,
+      "maxGuests": 4,
+      "bedrooms": 2,
+      "beds": 2,
+      "bathrooms": 2,
+      "petFriendly": false,
+      "rating": 4.91,
+      "reviewCount": 63,
+      "hostKey": "roam-demo-host-elena-ruiz",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-no-pets", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Key West",
+        "region": "FL",
+        "country": "United States",
+        "neighborhood": "New Town",
+        "coordinates": {"lat": 24.5551, "lng": -81.7799},
+        "nearbyPlaces": [
+          {"name": "Smathers Beach", "placeType": "beach", "distanceMiles": 1.4},
+          {"name": "Historic Seaport", "placeType": "attraction", "distanceMiles": 2.6}
+        ]
+      },
+      "amenities": ["beachAccess", "outdoorDining", "pool", "kitchen"],
+      "imageUrl": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A tropical home base with a shaded outdoor dining spot, a small pool, and island beaches nearby."
+    },
+    {
+      "seedKey": "roam-demo-stay-boulder-creek-studio",
+      "name": "Boulder Creek Studio",
+      "slug": "boulder-creek-studio",
+      "propertyType": "city",
+      "nightlyRate": 186,
+      "maxGuests": 2,
+      "bedrooms": 1,
+      "beds": 1,
+      "bathrooms": 1,
+      "petFriendly": true,
+      "rating": 4.87,
+      "reviewCount": 39,
+      "hostKey": "roam-demo-host-priya-shah",
+      "policyKeys": ["roam-demo-policy-house-rules", "roam-demo-policy-pet-rules", "roam-demo-policy-arrival"],
+      "location": {
+        "city": "Boulder",
+        "region": "CO",
+        "country": "United States",
+        "neighborhood": "Whittier",
+        "coordinates": {"lat": 40.0218, "lng": -105.2782},
+        "nearbyPlaces": [
+          {"name": "Boulder Creek Path", "placeType": "outdoors", "distanceMiles": 0.3},
+          {"name": "Pearl Street Mall", "placeType": "foodAndDrink", "distanceMiles": 0.7}
+        ]
+      },
+      "amenities": ["workspace", "mountainView", "wifi", "freeParking"],
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "copyContext": "A compact studio with a work nook, close to the creek path and the cafes of central Boulder."
+    }
+  ]
+}
